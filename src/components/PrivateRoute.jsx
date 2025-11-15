@@ -1,0 +1,1 @@
+{'content': 'import { Navigate } from \'react-router-dom\'\n\nconst PrivateRoute = ({ children }) => {\n  const isAuthenticated = localStorage.getItem(\'isAuthenticated\')\n  \n  return isAuthenticated ? children : <Navigate to="/login" replace />\n}\n\nexport default PrivateRoute'}
